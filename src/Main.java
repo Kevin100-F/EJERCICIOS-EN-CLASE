@@ -1,14 +1,28 @@
+import java.util.*;
+
 public class Main {
     public static void main(String[] args) {
 
-        System.out.println("Hello World");
-        System.out.println("1 GIT STATUS - ESTADO RAMA");
-        System.out.println("2 GIT ADD . - AGREGAR ARCHIVOS");
-        System.out.println("3 GIT COMMIT -M GUARDAR LOCAL");
-        System.out.println("4 GIT PUSH ORIGIN - SUBIR CAMBIOS");
-        System.out.println("5 GIT CLONE - CLONAR PROYECTO");
-        System.out.println("6 GIT BRANCH - VER LAS RAMAS");
-        System.out.println("7 GIT FETCH - RAMAS REMOTAS");
-        System.out.println("8 GIT SWITCH -C - CREAR Y POSICIONARME SOBRE LA RAMA");
+        Random ale = new Random();
+        int Suma = 0;
+        int Suma2 = 0;
+        for (int i = 1; i <= 100; i += 1) {
+            int num1 = ale.nextInt((200 - 1) + 1) + 1;
+            if (num1 % 2 == 0) {
+                Suma += num1;
+                System.out.println(Suma);
+            } else {
+                Suma2+=num1;
+                System.out.println(Suma2);
+            }
+            System.out.println("La suma de los numeros pares es: "+ Suma);
+            System.out.println("La suma de los numeros impares es: "+Suma2);
+        }
+    int suma= 0;
+        for (int i=1; i<=100; i++){
+            int num1 = ale.nextInt((200 - 1) + 1) + 1;
+            suma += num1;
+        }
+        System.out.println("la suma de los numeros es:"+ suma);
     }
 }
